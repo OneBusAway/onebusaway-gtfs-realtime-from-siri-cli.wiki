@@ -1,1 +1,6 @@
-Welcome to the onebusaway-gtfs-realtime-from-siri-cli wiki!
+We provide a utility to convert real-time public transit data in the [SIRI](http://siri.org.uk) format into the [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime) format.
+
+For more information on running the tool, check out the latest project documentation:
+
+* [Stable Documentation](http://developer.onebusaway.org/modules/onebusaway-gtfs-realtime-from-siri-cli/current/)
+* [Latest SNAPSHOT Documentation](http://developer.onebusaway.org/modules/onebusaway-gtfs-realtime-from-siri-cli/current-SNAPSHOT/)
